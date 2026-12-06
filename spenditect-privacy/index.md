@@ -1,8 +1,11 @@
 # Privacy Policy — Spenditect
 
 **Effective date:** 06 December 2026
+
 **Developer:** Sithira Perera
+
 **Contact:** sithiraindulaperera@gmail.com
+
 
 Spenditect ("the app", "we", "us") is a personal and household finance app for Android. It is built to work **offline**, and your financial data stays **on your device**. This policy explains what data the app handles, how it handles it, and the choices you have.
 
